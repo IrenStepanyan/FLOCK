@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  FLOCK app screen.  (Meri)
+  Security: the Content-Security-Policy allows only our own CSS/JS files. No inline scripts,
+  no inline event handlers, no network access, no external resources.
+  The page never inserts text as HTML; app.js uses textContent only.
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FLOCK</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+    <span id="net" class="net">offline</span>
+    <button id="zone" class="zone" type="button" aria-label="Current zone">no zone</button>
+</header>
+
+<main>
+    <!-- one section per ScreenMode; app.js shows exactly one -->
+    <section id="SEARCHING_BUILDING" class="view">
+        <p class="big">Looking for a FLOCK building…</p>
+    </section>
+
+    <section id="IDLE" class="view" hidden>
+        <p class="big" id="idle-building"></p>
+        <p class="sub">No emergency.</p>
+    </section>
+
+    <section id="LOCATING" class="view" hidden>
+        <p class="big">Locating you…</p>
+    </section>
+
+    <section id="GUIDE" class="view" hidden>
+        <h1 class="title">EVACUATE</h1>
+        <svg id="arrow" class="arrow" viewBox="0 0 100 100" aria-hidden="true">
+            <polygon points="50,4 92,50 64,50 64,96 36,96 36,50 8,50"/>
+        </svg>
+        <!-- aria-live: screen readers (TalkBack) announce each new direction for blind users -->
+        <p id="instruction" class="instruction" aria-live="assertive"></p>
+        <p id="exit-info" class="sub"></p>
+    </section>
+
+    <section id="NO_ROUTE" class="view danger" hidden>
+        <p class="big" aria-live="assertive">No safe path found.<br>Press I'M TRAPPED.<br>Rescuers will see your location.</p>
+    </section>
+
+    <section id="AT_EXIT" class="view safe" hidden>
+        <p class="big" aria-live="assertive">✔ You are at the exit.<br>Move away from the building.</p>
+    </section>
+</main>
+
+<footer>
+    <button id="trapped" class="trapped" type="button" hidden>I'M TRAPPED</button>
+    <label class="toggle"><input id="wheelchair" type="checkbox"> Wheelchair / no stairs</label>
+</footer>
+
+<div id="picker" class="picker" hidden role="dialog" aria-label="Choose zone (demo)">
+    <h2>Demo: choose zone</h2>
+    <div id="picker-list"></div>
+    <button id="picker-cancel" type="button">Cancel</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

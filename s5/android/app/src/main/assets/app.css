@@ -1,0 +1,40 @@
+/* FLOCK app screen. High contrast + large text: readable in smoke and darkness (accessibility). */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; padding: 18px; display: flex; flex-direction: column;
+  font-family: sans-serif; background: #111; color: #fff;
+  transition: background .3s;
+}
+body.alarm { background: #1a0000; }
+[hidden] { display: none !important; }
+
+.bar { display: flex; align-items: center; gap: 8px; font-size: 16px; }
+.net { font-weight: bold; color: #ffa726; }
+.net.online { color: #66bb6a; }
+.zone {
+  margin-left: auto; font-weight: bold; font-size: 16px; color: #fff;
+  background: none; border: 0; padding: 6px 0; user-select: none;
+}
+
+main { flex: 1; display: flex; }
+.view { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.big { font-size: 28px; line-height: 1.4; margin: 0; }
+.sub { font-size: 20px; color: #bbb; margin: 8px 0 0; }
+.danger .big { color: #ff5252; }
+.safe .big { color: #69f0ae; }
+
+.title { color: #ff5252; font-size: 34px; font-weight: 900; letter-spacing: 2px; margin: 0; }
+.arrow { width: 230px; height: 230px; margin: 20px 0; transition: transform .4s; fill: #ff5252; }
+.instruction { font-size: 30px; font-weight: bold; margin: 0; }
+
+.trapped {
+  width: 100%; height: 76px; border: 0; border-radius: 12px;
+  background: #e53935; color: #fff; font-size: 26px; font-weight: bold;
+}
+.trapped:disabled { background: #666; }
+.toggle { display: flex; align-items: center; gap: 12px; font-size: 18px; padding: 14px 0; }
+.toggle input { width: 28px; height: 28px; }
+
+.picker { position: fixed; inset: 0; background: rgba(0, 0, 0, .9); padding: 30px; overflow-y: auto; }
+.picker button { display: block; width: 100%; padding: 14px; margin: 6px 0; font-size: 18px; }
