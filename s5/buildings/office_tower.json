@@ -1,0 +1,335 @@
+{
+  "building_id": "office_tower",
+  "name": "Corporate Office Tower - Floor 3",
+  "version": 1,
+  "meters_per_px": 0.1,
+  "beacon_uuid": "f10c0000-0000-4000-8000-000000000003",
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Main Lobby",
+      "type": "corridor",
+      "x": 450,
+      "y": 130,
+      "floor": 3,
+      "area_m2": 40
+    },
+    {
+      "id": 1,
+      "name": "East Corridor",
+      "type": "corridor",
+      "x": 700,
+      "y": 130,
+      "floor": 3,
+      "area_m2": 40
+    },
+    {
+      "id": 2,
+      "name": "West Corridor",
+      "type": "corridor",
+      "x": 300,
+      "y": 130,
+      "floor": 3,
+      "area_m2": 40
+    },
+    {
+      "id": 3,
+      "name": "Office 102",
+      "type": "room",
+      "x": 600,
+      "y": 230,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 4,
+      "name": "Office 101",
+      "type": "room",
+      "x": 400,
+      "y": 230,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 5,
+      "name": "Conf Room B",
+      "type": "room",
+      "x": 700,
+      "y": 330,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 6,
+      "name": "Conf Room A",
+      "type": "room",
+      "x": 300,
+      "y": 330,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 7,
+      "name": "Kitchen",
+      "type": "room",
+      "x": 500,
+      "y": 330,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 8,
+      "name": "Spine Hall",
+      "type": "corridor",
+      "x": 500,
+      "y": 530,
+      "floor": 3,
+      "area_m2": 40
+    },
+    {
+      "id": 9,
+      "name": "Office 202",
+      "type": "room",
+      "x": 700,
+      "y": 530,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 10,
+      "name": "Office 201",
+      "type": "room",
+      "x": 300,
+      "y": 530,
+      "floor": 3,
+      "area_m2": 30
+    },
+    {
+      "id": 11,
+      "name": "Stairs West",
+      "type": "stairs",
+      "x": 200,
+      "y": 630,
+      "floor": 3,
+      "area_m2": 15
+    },
+    {
+      "id": 12,
+      "name": "Stairs East",
+      "type": "stairs",
+      "x": 800,
+      "y": 630,
+      "floor": 3,
+      "area_m2": 15
+    },
+    {
+      "id": 13,
+      "name": "EXIT North",
+      "type": "exit",
+      "x": 500,
+      "y": 70,
+      "floor": 3,
+      "area_m2": 10,
+      "exit_flow_pps": 1.5
+    },
+    {
+      "id": 14,
+      "name": "EXIT West",
+      "type": "exit",
+      "x": 140,
+      "y": 730,
+      "floor": 3,
+      "area_m2": 10,
+      "exit_flow_pps": 1.0
+    },
+    {
+      "id": 15,
+      "name": "EXIT East",
+      "type": "exit",
+      "x": 860,
+      "y": 730,
+      "floor": 3,
+      "area_m2": 10,
+      "exit_flow_pps": 1.0
+    },
+    {
+      "id": 16,
+      "name": "EXIT South",
+      "type": "exit",
+      "x": 500,
+      "y": 730,
+      "floor": 3,
+      "area_m2": 10,
+      "exit_flow_pps": 1.5
+    }
+  ],
+  "edges": [
+    {
+      "u": 0,
+      "v": 1
+    },
+    {
+      "u": 0,
+      "v": 2
+    },
+    {
+      "u": 0,
+      "v": 7
+    },
+    {
+      "u": 1,
+      "v": 3
+    },
+    {
+      "u": 1,
+      "v": 5
+    },
+    {
+      "u": 2,
+      "v": 4
+    },
+    {
+      "u": 2,
+      "v": 6
+    },
+    {
+      "u": 3,
+      "v": 5
+    },
+    {
+      "u": 4,
+      "v": 6
+    },
+    {
+      "u": 5,
+      "v": 8
+    },
+    {
+      "u": 6,
+      "v": 8
+    },
+    {
+      "u": 7,
+      "v": 8
+    },
+    {
+      "u": 8,
+      "v": 9
+    },
+    {
+      "u": 8,
+      "v": 10
+    },
+    {
+      "u": 9,
+      "v": 12
+    },
+    {
+      "u": 10,
+      "v": 11
+    },
+    {
+      "u": 11,
+      "v": 14
+    },
+    {
+      "u": 12,
+      "v": 15
+    },
+    {
+      "u": 8,
+      "v": 16
+    },
+    {
+      "u": 0,
+      "v": 13
+    }
+  ],
+  "beacons": [
+    {
+      "major": 3,
+      "minor": 0,
+      "node": 0
+    },
+    {
+      "major": 3,
+      "minor": 1,
+      "node": 1
+    },
+    {
+      "major": 3,
+      "minor": 2,
+      "node": 2
+    },
+    {
+      "major": 3,
+      "minor": 3,
+      "node": 3
+    },
+    {
+      "major": 3,
+      "minor": 4,
+      "node": 4
+    },
+    {
+      "major": 3,
+      "minor": 5,
+      "node": 5
+    },
+    {
+      "major": 3,
+      "minor": 6,
+      "node": 6
+    },
+    {
+      "major": 3,
+      "minor": 7,
+      "node": 7
+    },
+    {
+      "major": 3,
+      "minor": 8,
+      "node": 8
+    },
+    {
+      "major": 3,
+      "minor": 9,
+      "node": 9
+    },
+    {
+      "major": 3,
+      "minor": 10,
+      "node": 10
+    },
+    {
+      "major": 3,
+      "minor": 11,
+      "node": 11
+    },
+    {
+      "major": 3,
+      "minor": 12,
+      "node": 12
+    },
+    {
+      "major": 3,
+      "minor": 13,
+      "node": 13
+    },
+    {
+      "major": 3,
+      "minor": 14,
+      "node": 14
+    },
+    {
+      "major": 3,
+      "minor": 15,
+      "node": 15
+    },
+    {
+      "major": 3,
+      "minor": 16,
+      "node": 16
+    }
+  ]
+}
