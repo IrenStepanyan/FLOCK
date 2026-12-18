@@ -1,0 +1,371 @@
+{
+  "building_id": "medical_center",
+  "name": "City Medical Center - Floor 2",
+  "version": 1,
+  "meters_per_px": 0.1,
+  "beacon_uuid": "f10c0000-0000-4000-8000-000000000002",
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Main Atrium",
+      "type": "corridor",
+      "x": 500,
+      "y": 150,
+      "floor": 2,
+      "area_m2": 40
+    },
+    {
+      "id": 1,
+      "name": "East Hall",
+      "type": "corridor",
+      "x": 780,
+      "y": 150,
+      "floor": 2,
+      "area_m2": 40
+    },
+    {
+      "id": 2,
+      "name": "West Hall",
+      "type": "corridor",
+      "x": 220,
+      "y": 150,
+      "floor": 2,
+      "area_m2": 40
+    },
+    {
+      "id": 3,
+      "name": "Pharmacy",
+      "type": "room",
+      "x": 650,
+      "y": 250,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 4,
+      "name": "Lab A",
+      "type": "room",
+      "x": 350,
+      "y": 250,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 5,
+      "name": "X-Ray",
+      "type": "room",
+      "x": 780,
+      "y": 350,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 6,
+      "name": "MRI",
+      "type": "room",
+      "x": 220,
+      "y": 350,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 7,
+      "name": "Nurses Station",
+      "type": "room",
+      "x": 500,
+      "y": 350,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 8,
+      "name": "Central Corridor",
+      "type": "corridor",
+      "x": 500,
+      "y": 520,
+      "floor": 2,
+      "area_m2": 40
+    },
+    {
+      "id": 9,
+      "name": "Ward 202",
+      "type": "room",
+      "x": 780,
+      "y": 520,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 10,
+      "name": "Ward 201",
+      "type": "room",
+      "x": 220,
+      "y": 520,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 11,
+      "name": "Stairs West",
+      "type": "stairs",
+      "x": 120,
+      "y": 620,
+      "floor": 2,
+      "area_m2": 15
+    },
+    {
+      "id": 12,
+      "name": "Stairs East",
+      "type": "stairs",
+      "x": 880,
+      "y": 620,
+      "floor": 2,
+      "area_m2": 15
+    },
+    {
+      "id": 13,
+      "name": "EXIT North",
+      "type": "exit",
+      "x": 500,
+      "y": 50,
+      "floor": 2,
+      "area_m2": 10,
+      "exit_flow_pps": 1.5
+    },
+    {
+      "id": 14,
+      "name": "EXIT West",
+      "type": "exit",
+      "x": 80,
+      "y": 730,
+      "floor": 2,
+      "area_m2": 10,
+      "exit_flow_pps": 1.0
+    },
+    {
+      "id": 15,
+      "name": "EXIT East",
+      "type": "exit",
+      "x": 920,
+      "y": 730,
+      "floor": 2,
+      "area_m2": 10,
+      "exit_flow_pps": 1.0
+    },
+    {
+      "id": 16,
+      "name": "EXIT South",
+      "type": "exit",
+      "x": 500,
+      "y": 730,
+      "floor": 2,
+      "area_m2": 10,
+      "exit_flow_pps": 1.5
+    },
+    {
+      "id": 17,
+      "name": "Doctor's Office",
+      "type": "room",
+      "x": 650,
+      "y": 420,
+      "floor": 2,
+      "area_m2": 30
+    },
+    {
+      "id": 18,
+      "name": "Consultation",
+      "type": "room",
+      "x": 350,
+      "y": 420,
+      "floor": 2,
+      "area_m2": 30
+    }
+  ],
+  "edges": [
+    {
+      "u": 0,
+      "v": 1
+    },
+    {
+      "u": 0,
+      "v": 2
+    },
+    {
+      "u": 0,
+      "v": 7
+    },
+    {
+      "u": 1,
+      "v": 3
+    },
+    {
+      "u": 1,
+      "v": 5
+    },
+    {
+      "u": 3,
+      "v": 5
+    },
+    {
+      "u": 5,
+      "v": 9
+    },
+    {
+      "u": 9,
+      "v": 12
+    },
+    {
+      "u": 2,
+      "v": 4
+    },
+    {
+      "u": 2,
+      "v": 6
+    },
+    {
+      "u": 4,
+      "v": 6
+    },
+    {
+      "u": 6,
+      "v": 10
+    },
+    {
+      "u": 10,
+      "v": 11
+    },
+    {
+      "u": 7,
+      "v": 8
+    },
+    {
+      "u": 8,
+      "v": 16
+    },
+    {
+      "u": 8,
+      "v": 17
+    },
+    {
+      "u": 8,
+      "v": 18
+    },
+    {
+      "u": 8,
+      "v": 9
+    },
+    {
+      "u": 8,
+      "v": 10
+    },
+    {
+      "u": 11,
+      "v": 14
+    },
+    {
+      "u": 12,
+      "v": 15
+    },
+    {
+      "u": 0,
+      "v": 13
+    }
+  ],
+  "beacons": [
+    {
+      "major": 2,
+      "minor": 0,
+      "node": 0
+    },
+    {
+      "major": 2,
+      "minor": 1,
+      "node": 1
+    },
+    {
+      "major": 2,
+      "minor": 2,
+      "node": 2
+    },
+    {
+      "major": 2,
+      "minor": 3,
+      "node": 3
+    },
+    {
+      "major": 2,
+      "minor": 4,
+      "node": 4
+    },
+    {
+      "major": 2,
+      "minor": 5,
+      "node": 5
+    },
+    {
+      "major": 2,
+      "minor": 6,
+      "node": 6
+    },
+    {
+      "major": 2,
+      "minor": 7,
+      "node": 7
+    },
+    {
+      "major": 2,
+      "minor": 8,
+      "node": 8
+    },
+    {
+      "major": 2,
+      "minor": 9,
+      "node": 9
+    },
+    {
+      "major": 2,
+      "minor": 10,
+      "node": 10
+    },
+    {
+      "major": 2,
+      "minor": 11,
+      "node": 11
+    },
+    {
+      "major": 2,
+      "minor": 12,
+      "node": 12
+    },
+    {
+      "major": 2,
+      "minor": 13,
+      "node": 13
+    },
+    {
+      "major": 2,
+      "minor": 14,
+      "node": 14
+    },
+    {
+      "major": 2,
+      "minor": 15,
+      "node": 15
+    },
+    {
+      "major": 2,
+      "minor": 16,
+      "node": 16
+    },
+    {
+      "major": 2,
+      "minor": 17,
+      "node": 17
+    },
+    {
+      "major": 2,
+      "minor": 18,
+      "node": 18
+    }
+  ]
+}
