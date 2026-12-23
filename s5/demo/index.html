@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLOCK – Live Evacuation Demo</title>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header>
+  <h1>FLOCK <span>Intelligent Real-Time Evacuation &amp; Risk-Aware Routing</span></h1>
+  <p class="about">Interactive demo: the project's own routing, rule engine and server logic run in your browser.
+    Left: rescue dashboard. Right: the occupant app's screen. Sensors, beacons and people are simulated.</p>
+</header>
+
+<main>
+  <section class="dash">
+    <iframe id="dashboard" src="dashboard/index.html" title="Operator and rescue dashboard"></iframe>
+  </section>
+
+  <aside>
+    <div class="phone-frame">
+      <iframe id="phone" src="phone/index.html" title="Occupant app screen"></iframe>
+    </div>
+
+    <div class="panel">
+      <h2>Scenario</h2>
+      <label>Building
+        <select id="building-select">
+          <option value="office_tower">Corporate Office Tower</option>
+          <option value="medical_center">City Medical Center</option>
+        </select>
+      </label>
+      <div class="row">
+        <button id="crowd">Add 40 people</button>
+        <button id="alarm" class="danger">Raise alarm</button>
+        <button id="clear-alarm" class="ok">Clear alarm</button>
+      </div>
+      <label>Hazard zone <select id="hazard-zone"></select></label>
+      <div class="row">
+        <button id="fire" class="danger">Start fire</button>
+        <button id="smoke" class="warn">Start smoke</button>
+        <button id="clear-hazards">Clear hazards</button>
+      </div>
+
+      <h2>Phone</h2>
+      <label>Standing in <select id="zone-select"></select></label>
+      <div class="row">
+        <button id="walk">Walk to next zone</button>
+        <label class="check"><input type="checkbox" id="autowalk"> auto-walk</label>
+        <label class="check"><input type="checkbox" id="online" checked> network</label>
+      </div>
+      <p class="meta">Route from: <b id="route-source">–</b></p>
+      <p class="hint">Lock a door from the dashboard to see the route change. Turn the network off:
+        the phone keeps guiding with its offline map.</p>
+    </div>
+  </aside>
+</main>
+
+<div id="loading"><div><div class="spinner"></div><p id="loading-text">Loading…</p></div></div>
+<script src="demo.js"></script>
+</body>
+</html>
