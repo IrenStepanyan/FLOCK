@@ -25,9 +25,11 @@ cp "$S5/demo/phone-bridge.js" "$OUT/phone/"
 sed -i 's#<script src="app.js"#<script src="phone-bridge.js"></script>\n<script src="app.js"#' "$OUT/phone/index.html"
 
 # 4. Iren's operator dashboard, unchanged; dashboard-shim.js sends its requests to the in-browser backend
+#    and dashboard-mobile.css (demo only) lets it fit a phone screen
 cp "$S5/backend/static/dashboard.html" "$OUT/dashboard/index.html"
-cp "$S5/demo/dashboard-shim.js" "$OUT/dashboard/"
+cp "$S5/demo/dashboard-shim.js" "$S5/demo/dashboard-mobile.css" "$OUT/dashboard/"
 sed -i 's#<script>#<script src="dashboard-shim.js"></script>\n<script>#' "$OUT/dashboard/index.html"
+sed -i 's#</head>#<link rel="stylesheet" href="dashboard-mobile.css">\n</head>#' "$OUT/dashboard/index.html"
 
 touch "$OUT/.nojekyll"
 echo "demo built in $OUT"

@@ -1,7 +1,7 @@
 /*
  * FLOCK web demo.
  * Runs the project's real Python code in the browser (Pyodide) and connects it to the real
- * operator dashboard (left) and the real phone screen of the Android app (right).
+ * operator dashboard and the real phone screen of the Android app.
  * This file only plays the parts that need hardware or a network: the server transport,
  * the phone's Java side (EvacuationController) and the demo controls.
  */
@@ -25,7 +25,19 @@
     });
   }
 
+  // ------------------------------------------------------------------ view tabs (small screens only)
+  function initTabs() {
+    var tabs = document.querySelectorAll('.tabs [role="tab"]');
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        $('main').dataset.view = tab.dataset.view;
+        tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+      });
+    });
+  }
+
   async function boot() {
+    initTabs();
     var base = window.FLOCK_PYODIDE_URL || PYODIDE_URL;
     status('Loading Python…');
     await loadScript(base + 'pyodide.js');

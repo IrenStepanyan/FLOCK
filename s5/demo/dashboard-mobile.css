@@ -1,0 +1,38 @@
+/* Web demo only: lets the operator dashboard fit a phone screen. The dashboard file itself is unchanged. */
+@media (max-width: 700px) {
+    body { 
+        flex-direction: column; 
+        height: auto; 
+    }
+
+    #bar select { 
+        flex: 1 1 100%; 
+        font-size: 16px; 
+    }
+
+    #bar button { 
+        flex: 1; 
+        font-size: 16px; 
+    }
+
+    #status { 
+        margin-left: 0; 
+    }
+
+    /* the map keeps a readable size; swipe sideways to see all of it */
+    #left { 
+        overflow-x: auto; 
+    }
+
+    canvas { 
+        flex: none; 
+        width: 700px; 
+        min-width: 700px; 
+        height: 440px; 
+    }
+
+    #right { 
+        width: auto; 
+        overflow: visible; 
+    }
+}

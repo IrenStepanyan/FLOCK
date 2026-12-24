@@ -10,12 +10,18 @@
 <header>
   <h1>FLOCK <span>Intelligent Real-Time Evacuation &amp; Risk-Aware Routing</span></h1>
   <p class="about">Interactive demo: the project's own routing, rule engine and server logic run in your browser.
-    Left: rescue dashboard. Right: the occupant app's screen. Sensors, beacons and people are simulated.</p>
+    You see the rescue dashboard and the occupant app's screen. Sensors, beacons and people are simulated.</p>
 </header>
 
-<main>
+<nav class="tabs" role="tablist" aria-label="View">
+  <button role="tab" id="tab-phone" aria-selected="true" data-view="phone">Phone</button>
+  <button role="tab" id="tab-dash" aria-selected="false" data-view="dash">Dashboard</button>
+</nav>
+
+<main id="main" data-view="phone">
   <section class="dash">
     <iframe id="dashboard" src="dashboard/index.html" title="Operator and rescue dashboard"></iframe>
+    <p class="hint mobile-only">Swipe the map sideways to see all of it. People counts and the rescue panel are under the map.</p>
   </section>
 
   <aside>
